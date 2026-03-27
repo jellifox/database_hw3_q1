@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>Flight Details</title></head>
+<body>
+    <h2>Flight Details: {{ f_num }}</h2>
+    <p>Date: {{ d_date }}</p>
+    <hr>
+    {% if info %}
+        <p>Aircraft Capacity: {{ info.capacity }}</p>
+        <p>Available Seats: <strong>{{ info.available }}</strong></p>
+    {% else %}
+        <p>Not available</p>
+    {% endif %}
+    <br>
+    <button onclick="history.back()">Back to List</button>
+</body>
+</html>

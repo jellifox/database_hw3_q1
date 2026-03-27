@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>Flight Search</title></head>
+<body>
+    <h2>Flight Search</h2>
+    <form action="/search" method="POST">
+        <p>Origin Airport Code: <input type="text" name="origin_code" required placeholder="e.g., JFK"></p>
+        <p>Destination Airport Code: <input type="text" name="dest_code" required placeholder="e.g., LAX"></p>
+        <p>Date Range: 
+            <input type="date" name="start_date" required> 
+            to 
+            <input type="date" name="end_date" required>
+        </p>
+        <button type="submit">Search Flights</button>
+    </form>
+</body>
+</html>
